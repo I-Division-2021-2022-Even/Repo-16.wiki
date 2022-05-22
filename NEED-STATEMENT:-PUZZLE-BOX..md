@@ -19,4 +19,75 @@
 |16| Should it display give signal when the puzzle is solved?| yes | function |
 |17| Should it be fully automatic or semi automatic?| semiautomatic | function |
 |18| Should the box be opened without solving the puzzle in case of emergency?| yes | function |
+
+
+ 
+
+ 1.2 Identifying the  client's objectives
+
+| si.no | objective |
+|----|----|
+|1| light weight |
+|2| Portable |
+|3| cards |
+|4| battery |
+|5| opaque |
+|6| compartments |
+|7| easy or moderate |
+
+
+# problem definition version 1.1:-
+
+Design a puzzle box ,which is able to stored the cards. It should be portable and it have battery .
+It should be transparent.
+
+
+
+1.3 identifying constraints. 
+
+| si.no | constraints |
+|----|----|
+|1| 10cm*15cm*20cm |
+|2| 1kg |
+|3| 3000 rupees |
+|4| 3 liters |
+|5| 1 min |
+|6| 2 compartments |
+
+
+# problem definition version 1.2:- 
+
+Design a puzzle box ,which is able to stored the cards. It should be portable and it have battery .
+It should be transparent. Puzzle box should not exceed the volume of 1cm*15cm*20cm cubic cm, budget 
+to build should not exceed RS.3000 and it should operate at 1minute.
+
+
+
+1.4 Identifying functions.
+
+| si.no | functions |
+|----|----|
+|1| storing facility |
+|2| warning ,when box gets wrong |
+|3| semi automatic |
+|4| open the box without solving the puzzle |
+
+
+# problem definition 1.3:-
+
+Design a puzzle box ,which is able to stored the cards. It should be portable and it have battery .
+It should be transparent. Puzzle box should not exceed the volume of 1cm*15cm*20cm cubic cm, budget 
+to build should not exceed RS.3000 and it should operate at 1minute. Puzzle box should have storing 
+facility, when puzzle get solved it should  be make a sound for working, it should be opened without 
+solving puzzle in case of emergency. 
+
+
+
+
+
+
+
+
+
+
  
