@@ -19,6 +19,7 @@
 # 2.3 Functional Clustering.
 
 
-![WhatsApp Image 2022-05-25 at 10 05 45 PM](https://user-images.githubusercontent.com/105162756/170323712-5512ff4e-db45-4472-a450-a9bdf426ae32.jpeg)
+
+![WhatsApp Image 2022-05-27 at 2 00 34 PM](https://user-images.githubusercontent.com/105312909/170662747-f09e7028-47e7-46a0-a6b9-388846093dce.jpeg)
 
 
