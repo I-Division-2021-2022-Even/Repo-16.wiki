@@ -22,4 +22,18 @@
 
 ![WhatsApp Image 2022-05-27 at 2 00 34 PM](https://user-images.githubusercontent.com/105312909/170662747-f09e7028-47e7-46a0-a6b9-388846093dce.jpeg)
 
+#  2.4 Sub systems identified.
 
+
+1. Opening of the box.
+
+2.Storing of the product. 
+
+3.Locking system.
+
+
+
+
+
+
+#
