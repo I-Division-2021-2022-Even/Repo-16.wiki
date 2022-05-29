@@ -5,15 +5,16 @@ puzzle box.
 SOURCE::
 you tube.
 
-COMPONENTS::
-magnets, cables, card board.
+COMPONENT::
+
+helical gear, D.C motor, cell, button.
 
 
 WORKING MECHANISM::
+
 A puzzle box is a security box built for storing some small things. Here opening of puzzle box is done by solving the puzzle.
-The inner section of puzzle box consist some holes, in that holes fixed the magnet and it work with combination of letters.
-Other side of the digits are fixed, we fixed the cable with the correct combination, when all lights are on then the box will
-be opened.
+
+
 
 
 LINK::https://youtu.be/ibUV-bxcCZA
