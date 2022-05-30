@@ -1,6 +1,6 @@
 ### Pertinent information of puzzle box
 
-Title - Puzzle box
+Title - Puzzle box by solving a simple math puzzle
 
 Source - 
 
